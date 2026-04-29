@@ -187,20 +187,20 @@ export default function ContactPage() {
               >
                 <h3 className="text-xl font-semibold mb-4 text-white">Our Locations</h3>
                 <div className="space-y-6">
-                  {/* Dallas/Texas Location */}
+                  {/* Flower Mound/Texas Location */}
                   <div>
                     <div className="flex items-start gap-3 mb-3">
                       <MapPin className="w-5 h-5 text-white flex-shrink-0 mt-1" />
                       <div>
-                        <p className="text-white font-medium">Dallas, TX</p>
-                        <p className="text-white/70 text-sm">8951 Cypress Waters Boulevard</p>
-                        <p className="text-white/70 text-sm">Suite 160</p>
-                        <p className="text-white/70 text-sm">Dallas, TX 75019</p>
+                        <p className="text-white font-medium">Flower Mound, TX</p>
+                        <p className="text-white/70 text-sm">2201 Spinks Rd.</p>
+                        <p className="text-white/70 text-sm">Suite 154</p>
+                        <p className="text-white/70 text-sm">Flower Mound, TX 75022</p>
                       </div>
                     </div>
                     <div className="rounded-lg overflow-hidden border border-white/10">
                       <iframe
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3349.4916449282736!2d-96.90464892417!3d32.93166737362234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864c27f3f3f3f3f3%3A0x1234567890abcdef!2s8951%20Cypress%20Waters%20Blvd%20%23160%2C%20Dallas%2C%20TX%2075019!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus"
+                        src="https://www.google.com/maps?q=2201+Spinks+Rd+Suite+154,+Flower+Mound,+TX+75022&output=embed"
                         width="100%"
                         height="200"
                         style={{ border: 0 }}

@@ -50,7 +50,7 @@ export default function Footer() {
               Enterprise Business Data LLC has over 20 years of experience delivering IT Consulting Services an all-encompassing approach to Workday stability and enhancements.
             </p>
             <div className="space-y-2 text-sm text-foreground-muted mb-4">
-              <div>Dallas, Texas</div>
+              <div>Flower Mound, Texas</div>
             </div>
             <div className="flex items-center gap-4">
               <a
